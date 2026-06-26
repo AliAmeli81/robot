@@ -1,0 +1,66 @@
+# ============================================================
+#  سلکتورهای CSS سامانه سماد
+#  مهم‌ترین فایل برای نگهداری: اگر سایت تغییر کرد، فقط همین
+#  مقادیر را با Inspect مرورگر (F12) به‌روز کنید — نیاز به
+#  تغییر کد پایتون نیست.
+#
+#  راهنمای پیدا کردن سلکتور:
+#   1) روی عنصر موردنظر راست‌کلیک -> Inspect
+#   2) روی عنصر در پنل DevTools راست‌کلیک -> Copy -> Copy selector
+#   3) مقدار را اینجا جایگزین کنید
+#
+#  توجه: مقادیر زیر PLACEHOLDER هستند و حتماً باید با مقادیر
+#  واقعی سایت جایگزین شوند.
+# ============================================================
+
+login:
+  # فیلد نام کاربری در صفحه ورود
+  username_input: "input[name='username']"
+  # فیلد رمز عبور
+  password_input: "input[name='password']"
+  # دکمه‌ی ورود
+  submit_button: "button[type='submit']"
+  # پیام خطای ورود (اگر ظاهر شد یعنی لاگین ناموفق بوده)
+  login_error: ".alert-danger, .error-message"
+  # عنصری که بعد از ورود موفق نمایش داده می‌شود (مثلاً لینک خروج)
+  login_success_indicator: "a[href*='logout'], .user-profile"
+
+navigation:
+  # لینک/دکمه‌ی ورود به بخش رزرو غذا
+  food_reservation_link: "a[href*='food'], a[href*='reservation']"
+  # اگر لینک مستقیمی دارید، آن را اینجا بگذارید (اختیاری)
+  food_url: ""
+
+food_page:
+  # دکمه‌ی رفتن به هفته‌ی آینده (در صورت وجود)
+  next_week_button: ".next-week, a[title*='بعد']"
+
+  # --- روزها و وعده‌ها به‌صورت تب ---
+  # الگوی سلکتور تبِ هر روز؛ {day} با sat/sun/... جایگزین می‌شود.
+  day_tab: "li[data-day='{day}'] a"
+  # الگوی سلکتور تبِ هر وعده؛ {meal} با breakfast/lunch/dinner جایگزین می‌شود.
+  meal_tab: "a[data-meal='{meal}']"
+
+  # --- گزینه‌های غذا ---
+  # کانتینر هر گزینه‌ی غذا (یک کارت/ردیف کامل)
+  food_option: ".food-option, .meal-row"
+  # نام غذا درون کانتینر (برای تطبیق با food_priority)
+  food_option_label: ".food-name, .option-title"
+  # دکمه‌ی رادیو/چک‌باکس درون کانتینر که باید کلیک شود
+  option_radio: "input[type='radio'], input[type='checkbox']"
+  # قیمت غذا درون کانتینر (اختیاری، برای جمع هزینه)
+  option_price: ".price, .food-price"
+  # دکمه‌ی تأیید/ثبت برای هر وعده (اگر به‌صورت مجزا وجود دارد)
+  meal_confirm_button: ".add-to-cart, .confirm-meal"
+
+wallet:
+  # عنصری که موجودی کیف پول را نشان می‌دهد (مثل: "موجودی: ۱۲۰٬۰۰۰ تومان")
+  balance_text: ".wallet-balance, .credit"
+
+checkout:
+  # عنصری که مجموع قابل پرداخت را نشان می‌دهد
+  total_text: ".total-price, .payable"
+  # دکمه‌ی نهایی کردن پرداخت
+  pay_button: "#pay-btn, button.pay, .checkout-button"
+  # پیام موفقیت پس از پرداخت
+  success_message: ".alert-success, .success-message"

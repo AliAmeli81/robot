@@ -1,0 +1,17 @@
+# محیط مجازی
+venv/
+.venv/
+env/
+
+# اطلاعات حساس - هرگز کامیت نشود
+.env
+
+# لاگ‌ها
+logs/
+*.log
+
+# کش پایتون
+__pycache__/
+*.py[cod]
+*.egg-info/
+.ipynb_checkpoints/
